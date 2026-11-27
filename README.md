@@ -1,6 +1,6 @@
 # Lithos — Palaeolithic Lithic Analysis System
 
-Research software for quantitative lithic analysis and data standardization in Palaeolithic archaeology.
+Research software for quantitative lithic analysis, data standardization and reproducible research in Palaeolithic archaeology.
 
 **Version:** v1.0.2 · Pre-release · Windows 10/11 (64-bit)
 
@@ -24,8 +24,8 @@ I started this project to make quantitative lithic analysis more systematic and 
 
 My longer-term interests include:
 
-- Standardizing lithic documentation and improving interoperability between research datasets.
-- Developing reproducible analytical workflows for comparing assemblages.
+- Standardizing lithic documentation and improving interoperability between research datasets in line with the [FAIR principles](https://doi.org/10.1038/sdata.2016.18) (Findable, Accessible, Interoperable and Reusable).
+- Supporting open science through documented analytical methods, transparent workflows and reproducible comparisons of assemblages.
 - Exploring machine learning for lithic classification and morphological comparison.
 - Investigating similarities between surface assemblages and stratigraphically documented reference collections, while accounting for sampling bias, taphonomy and technological convergence.
 
@@ -53,8 +53,8 @@ Bu projeyi yontmataş analizlerini daha sistematik hale getirmek ve farklı Pale
 
 ### Gelecekteki araştırma hedefleri
 
-- Yontmataş verilerinin belgelenmesinde standardizasyon ve farklı veri yapıları arasında uyumluluk.
-- Buluntu topluluklarının karşılaştırılmasına yönelik tekrarlanabilir analiz yöntemleri.
+- [FAIR ilkeleri](https://doi.org/10.1038/sdata.2016.18) (bulunabilirlik, erişilebilirlik, birlikte çalışabilirlik ve yeniden kullanılabilirlik) doğrultusunda yontmataş verilerinin belgelenmesinde standardizasyon ve farklı veri yapıları arasında uyumluluk.
+- Açık bilim (Open Science) yaklaşımı doğrultusunda analiz yöntemlerinin belgelenmesi, şeffaf araştırma süreçleri ve buluntu topluluklarının tekrarlanabilir yöntemlerle karşılaştırılması.
 - Yontmataş sınıflandırması ve biçimsel karşılaştırmalarda makine öğrenmesi yöntemlerinin araştırılması.
 - Stratigrafik bağlamı bilinen referans koleksiyonları ile yüzey buluntu toplulukları arasındaki benzerliklerin örnekleme, tafonomi ve teknolojik yakınsama gibi etkenler dikkate alınarak incelenmesi.
 
@@ -84,6 +84,10 @@ The current application uses the Gürbelen-18 schema. If blank templates are inc
 Original archaeological records, the original `GURBELEN-18.accdb`, derived research databases and private reports are not published here. Blank templates must contain no original records, identifying metadata, sensitive information or external data links. The blank database binaries are not included in the source repository.
 
 Özgün araştırma verileri, orijinal `GURBELEN-18.accdb`, türetilmiş araştırma veritabanları ve özel raporlar bu depoda paylaşılmamaktadır. Boş şablonlar özgün kayıtlar, kişisel veya hassas bilgiler ve dış veri bağlantıları içermemelidir. Boş veritabanı dosyaları kaynak kod deposuna dahil değildir.
+
+Future work will explore documented metadata, shared terminology and interoperable data exchange formats. Access to archaeological records remains subject to appropriate permissions and ethical restrictions; FAIR does not require unrestricted public access. The project is working toward these principles rather than claiming full FAIR compliance.
+
+Gelecek çalışmalarda üst veri yapılarının belgelenmesi, ortak terminoloji ve farklı sistemler arasında veri aktarımına uygun formatlar üzerinde durulacaktır. Arkeolojik verilere erişim ilgili izinlere ve etik sınırlamalara tabidir; FAIR ilkeleri tüm verilerin koşulsuz olarak kamuya açılmasını gerektirmez. Projenin bu ilkelerle tam uyumlu olduğu henüz ileri sürülmemektedir.
 
 ## Technical notes / Teknik bilgiler
 
